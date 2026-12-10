@@ -112,6 +112,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0049-group-anagrams](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0049-group-anagrams) |
 | [0137-single-number-ii](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0268-missing-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0318-maximum-product-of-word-lengths) |
 | [0713-subarray-product-less-than-k](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0713-subarray-product-less-than-k) |
@@ -161,6 +162,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0018-4sum](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0268-missing-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -220,6 +222,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0169-majority-element](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -254,6 +257,11 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [1046-last-stone-weight](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1046-last-stone-weight) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2558-take-gifts-from-the-richest-pile) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
