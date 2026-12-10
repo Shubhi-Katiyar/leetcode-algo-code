@@ -117,6 +117,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0713-subarray-product-less-than-k](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0733-flood-fill) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1019-next-greater-node-in-linked-list) |
+| [1046-last-stone-weight](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1046-last-stone-weight) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -248,4 +249,8 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | ------- |
 | [0070-climbing-stairs](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0509-fibonacci-number) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1046-last-stone-weight](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
