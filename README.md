@@ -14,6 +14,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0290-word-pattern](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0290-word-pattern) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0318-maximum-product-of-word-lengths) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0438-find-all-anagrams-in-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1844-replace-all-digits-with-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 ## Stack
