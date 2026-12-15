@@ -129,6 +129,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [1046-last-stone-weight](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1046-last-stone-weight) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -268,6 +269,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [1046-last-stone-weight](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1046-last-stone-weight) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Quickselect
 |  |
@@ -277,4 +279,5 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0011-container-with-most-water) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1962-remove-stones-to-minimize-the-total) |
 <!---LeetCode Topics End-->
