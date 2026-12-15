@@ -135,6 +135,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [2778-sum-of-squares-of-special-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2965-find-missing-and-repeated-values](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2965-find-missing-and-repeated-values) |
+| [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/3364-minimum-positive-sum-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -258,6 +259,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3360-stone-removal-game](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/3360-stone-removal-game) |
 ## Memoization
 |  |
@@ -271,6 +273,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [1046-last-stone-weight](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1046-last-stone-weight) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Quickselect
 |  |
 | ------- |
