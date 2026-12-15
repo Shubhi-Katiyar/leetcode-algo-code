@@ -58,6 +58,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0202-happy-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0290-word-pattern) |
+| [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0438-find-all-anagrams-in-a-string) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2965-find-missing-and-repeated-values](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2965-find-missing-and-repeated-values) |
@@ -122,6 +123,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0268-missing-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0318-maximum-product-of-word-lengths) |
+| [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0733-flood-fill) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0977-squares-of-a-sorted-array) |
@@ -174,6 +176,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0169-majority-element](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -234,10 +237,12 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0004-median-of-two-sorted-arrays](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0169-majority-element](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -270,6 +275,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
 | [1046-last-stone-weight](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1046-last-stone-weight) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2558-take-gifts-from-the-richest-pile) |
@@ -278,9 +284,14 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0011-container-with-most-water) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1962-remove-stones-to-minimize-the-total) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
