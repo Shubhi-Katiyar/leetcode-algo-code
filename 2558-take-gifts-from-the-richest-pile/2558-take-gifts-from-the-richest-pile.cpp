@@ -6,16 +6,15 @@ public:
             pq.push(x);
         }
         while(k--){
-            int num=pq.top();
+            int num=sqrt(pq.top());
             pq.pop();
-            int result=sqrt(num);
-            pq.push(result);
+            pq.push(num);
         }
-        long long ans=0;
+        long long sum=0;
         while(!pq.empty()){
-            ans+=pq.top();
+            sum+=pq.top();
             pq.pop();
         }
-        return ans;
+        return sum;
     }
 };
