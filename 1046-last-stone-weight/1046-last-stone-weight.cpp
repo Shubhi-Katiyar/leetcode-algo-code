@@ -5,20 +5,16 @@ public:
         for(int x:stones){
             pq.push(x);
         }
-        while(pq.size()>1){
-            int num1=pq.top();
+        while(pq.size()!=1){
+            int num=pq.top();
             pq.pop();
-            int num2=pq.top();
+            int val=num-pq.top();
             pq.pop();
-            int weight=num1-num2;
-            if(weight){
-                pq.push(weight);
-            }
+            pq.push(val);
         }
-        if(pq.empty()){
+        if(pq.size()==0){
             return 0;
         }
         return pq.top();
-
     }
 };
