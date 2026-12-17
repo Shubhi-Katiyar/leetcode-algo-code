@@ -40,6 +40,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0268-missing-number) |
+| [0658-find-k-closest-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0658-find-k-closest-elements) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0713-subarray-product-less-than-k](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0713-subarray-product-less-than-k) |
@@ -91,6 +92,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0151-reverse-words-in-a-string](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0202-happy-number) |
+| [0658-find-k-closest-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0658-find-k-closest-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1721-swapping-nodes-in-a-linked-list) |
@@ -127,6 +129,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0268-missing-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0268-missing-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0318-maximum-product-of-word-lengths) |
 | [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
+| [0658-find-k-closest-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0733-flood-fill) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0977-squares-of-a-sorted-array) |
@@ -180,6 +183,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
+| [0658-find-k-closest-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0658-find-k-closest-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -207,6 +211,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 |  |
 | ------- |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0658-find-k-closest-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0713-subarray-product-less-than-k) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/3364-minimum-positive-sum-subarray) |
 ## Prefix Sum
@@ -279,6 +284,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
+| [0658-find-k-closest-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0658-find-k-closest-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1046-last-stone-weight](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1046-last-stone-weight) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1962-remove-stones-to-minimize-the-total) |
