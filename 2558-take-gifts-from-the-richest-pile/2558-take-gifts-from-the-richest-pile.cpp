@@ -1,19 +1,17 @@
 class Solution {
 public:
     long long pickGifts(vector<int>& gifts, int k) {
-        priority_queue<int>pq;
-        for(int x:gifts){
-            pq.push(x);
-        }
+        vector<int>vec=gifts;
         while(k--){
-            int num=sqrt(pq.top());
-            pq.pop();
-            pq.push(num);
+            sort(vec.rbegin(),vec.rend());
+            int num=vec[0];
+            int val=sqrt(num);
+            vec.push_back(val);
+            vec.erase(vec.begin());
         }
         long long sum=0;
-        while(!pq.empty()){
-            sum+=pq.top();
-            pq.pop();
+        for(int x:vec){
+            sum+=x;
         }
         return sum;
     }
