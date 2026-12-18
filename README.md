@@ -14,6 +14,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0290-word-pattern](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0290-word-pattern) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0318-maximum-product-of-word-lengths) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0451-sort-characters-by-frequency) |
 | [1844-replace-all-digits-with-characters](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1844-replace-all-digits-with-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -64,6 +65,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0290-word-pattern](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0451-sort-characters-by-frequency) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2965-find-missing-and-repeated-values](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2965-find-missing-and-repeated-values) |
 ## Linked List
@@ -183,6 +185,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0451-sort-characters-by-frequency) |
 | [0658-find-k-closest-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0658-find-k-closest-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -251,6 +254,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | ------- |
 | [0169-majority-element](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0451-sort-characters-by-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -284,6 +288,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0451-sort-characters-by-frequency) |
 | [0658-find-k-closest-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0658-find-k-closest-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1046-last-stone-weight](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1046-last-stone-weight) |
@@ -304,6 +309,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0451-sort-characters-by-frequency) |
 ## Design
 |  |
 | ------- |
