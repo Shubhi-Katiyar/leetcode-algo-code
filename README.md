@@ -25,6 +25,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0042-trapping-rain-water](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0042-trapping-rain-water) |
 | [0445-add-two-numbers-ii](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0445-add-two-numbers-ii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1019-next-greater-node-in-linked-list) |
+| [2104-sum-of-subarray-ranges](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -141,6 +142,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2104-sum-of-subarray-ranges) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -210,6 +212,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0042-trapping-rain-water) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1019-next-greater-node-in-linked-list) |
+| [2104-sum-of-subarray-ranges](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/2104-sum-of-subarray-ranges) |
 ## Sliding Window
 |  |
 | ------- |
