@@ -33,6 +33,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0098-validate-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Search Tree
@@ -40,6 +41,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0098-validate-binary-search-tree](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0098-validate-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0268-missing-number) |
 | [0658-find-k-closest-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0658-find-k-closest-elements) |
@@ -51,6 +53,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0098-validate-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Hash Table
@@ -229,6 +232,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0098-validate-binary-search-tree) |
 | [0207-course-schedule](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0207-course-schedule) |
 | [0733-flood-fill](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0733-flood-fill) |
 ## Breadth-First Search
