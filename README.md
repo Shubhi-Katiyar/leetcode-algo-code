@@ -42,6 +42,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0035-search-insert-position) |
 | [0098-validate-binary-search-tree](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0098-validate-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0268-missing-number) |
@@ -129,6 +130,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0018-4sum](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0049-group-anagrams) |
