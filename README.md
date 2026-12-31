@@ -49,6 +49,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0658-find-k-closest-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0658-find-k-closest-elements) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0704-binary-search](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0713-subarray-product-less-than-k) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -142,6 +143,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0318-maximum-product-of-word-lengths](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0318-maximum-product-of-word-lengths) |
 | [0347-top-k-frequent-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0347-top-k-frequent-elements) |
 | [0658-find-k-closest-elements](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0658-find-k-closest-elements) |
+| [0704-binary-search](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0733-flood-fill) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0744-find-smallest-letter-greater-than-target) |
