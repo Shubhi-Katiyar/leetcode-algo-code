@@ -129,6 +129,7 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 | [0027-remove-element](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0049-group-anagrams) |
 | [0137-single-number-ii](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0137-single-number-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -329,4 +330,8 @@ A structured collection of my LeetCode solutions and algorithmic problem-solving
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0703-kth-largest-element-in-a-stream) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/Shubhi-Katiyar/leetcode-algo-code/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
